@@ -1,19 +1,20 @@
-with Ada.Text_IO; Use Ada.Text_IO;
+with Ada.Text_IO; use Ada.Text_IO;
 with Ada.Real_Time; use Ada.Real_Time;
 with Ada.Execution_Time; use Ada.Execution_Time;
 
 package body DJH.Execution_Time is
 
-   -- Provides a one line addition to a program to record its execution time
-   -- Author    : David Haley
-   -- Created   : 10/12/2021
-   -- Last Edit : 15/12/2021
-   -- 20211215 : Reduced Resolution to ms and increased the seconds to allow
-   -- for 7 digits of seconds
+   --  Provides a one line addition to a program to record its execution time
+   --  Author    : David Haley
+   --  Created   : 10/12/2021
+   --  Last Edit : 01/12/2026
+   --  20261201 : Compiler warnings relating to style removed.
+   --  20211215 : Reduced Resolution to ms and increased the seconds to allow
+   --  for 7 digits of seconds
 
    procedure Put_CPU_Time is
 
-      -- Displays CPU execution time to console
+      --  Displays CPU execution time to console
 
       Elapse_Time : CPU_Time;
       Seconds : Seconds_Count;
